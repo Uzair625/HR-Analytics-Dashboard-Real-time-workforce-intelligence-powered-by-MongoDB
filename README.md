@@ -1,6 +1,29 @@
-py and paste these directly into your resume:
-•Built a full-stack HR Analytics Dashboard using Python, MongoDB, and Streamlit with live CRUD operations and real-time data visualization
-•Designed and seeded a MongoDB collection of 1,000+ employee records with weighted distributions across 7 departments and 5 position levels
-•Implemented MongoDB aggregation pipelines for KPIs including attrition rate, promotion rate, salary analysis, and performance scoring
-•Built interactive Plotly charts with dynamic sidebar filters (department, position, gender, salary range) updating all views simultaneously
-•Configured environment-based secrets management using python-dotenv, virtual environments, and .gitignore best practices
+# HR Analytics Dashboard
+
+A real-time workforce intelligence dashboard built with Python, Streamlit, MongoDB, and Plotly.
+
+## Features
+
+- Live HR analytics dashboard with interactive filters and visualizations
+- MongoDB-backed employee dataset with aggregation-based KPIs
+- Dashboard views for headcount, salary analysis, performance, and attrition
+- Environment-based configuration using `.env` and secure `.gitignore`
+
+## Quick Start
+
+1. Copy `env.example` to `.env`
+2. Update `MONGO_URI`, `DB_NAME`, and `COLLECTION_NAME`
+3. Install dependencies:
+   ```bash
+   pip install -r requirments.txt
+   ```
+4. Run the app:
+   ```bash
+   streamlit run app.py
+   ```
+
+## Notes
+
+- Do not commit `.env` or local virtual environments to Git.
+- The repository is linked to two remotes: the original resume repo and this HR Analytics repo.
+
