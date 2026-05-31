@@ -73,7 +73,7 @@ def generate_employee(idx: int) -> dict:
     sat       = _weighted_choice(SATISFACTIONS, SAT_WEIGHTS)
     promoted  = random.choice(["Yes", "No"])
     overtime  = "Yes" if random.random() < 0.3 else "No"
-    hire_year = random.randint(2005, 2023)
+    hire_year = random.randint(2005, 2026)
     hire_date = datetime(hire_year, random.randint(1, 12), random.randint(1, 28))
 
     return {

@@ -533,7 +533,7 @@ with tab5:
                 }
                 return colors.get(val, "")
 
-            styled = emp_df.style.applymap(style_status, subset=["status"])
+            styled = emp_df.style.map(style_status, subset=["status"])
             st.dataframe(styled, use_container_width=True, hide_index=True)
             st.caption(f"Showing {len(emp_df)} records")
         else:
@@ -563,7 +563,7 @@ with tab5:
                 promoted = st.selectbox("Promoted", ["Yes", "No"])
             with c5:
                 overtime  = st.selectbox("Overtime", ["Yes", "No"])
-                hire_year = st.number_input("Hire Year", min_value=2000, max_value=2024, value=2023)
+                hire_year = st.number_input("Hire Year", min_value=2000, max_value=2026, value=2026)
 
             submitted = st.form_submit_button("➕ Add Employee", use_container_width=True)
             if submitted:
